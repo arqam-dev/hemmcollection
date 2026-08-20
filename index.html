@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hemm Collection | Elevate Your Style</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    <p>Free shipping on orders over $75 &nbsp;|&nbsp; Use code <strong>HEMM10</strong> for 10% off your first order</p>
+  </div>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <button class="nav__menu-btn" id="menuBtn" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav__logo">
+        <a href="index.html">HEMM<span>COLLECTION</span></a>
+      </div>
+
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#new-arrivals">New Arrivals</a></li>
+        <li><a href="#categories">Shop</a></li>
+        <li class="has-dropdown">
+          <a href="#">Collections ▾</a>
+          <ul class="dropdown">
+            <li><a href="#">Summer Edit</a></li>
+            <li><a href="#">Evening Wear</a></li>
+            <li><a href="#">Essentials</a></li>
+          </ul>
+        </li>
+        <li><a href="#about">About</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <button class="icon-btn" aria-label="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+        <button class="icon-btn" aria-label="Wishlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </button>
+        <button class="icon-btn cart-btn" id="cartBtn" aria-label="Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-nav__close" id="closeMenu" aria-label="Close menu">&times;</button>
+    <ul>
+      <li><a href="#new-arrivals">New Arrivals</a></li>
+      <li><a href="#categories">Shop</a></li>
+      <li><a href="#">Collections</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+  </div>
+
+  <main>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero__slides" id="heroSlides">
+
+        <div class="hero__slide active" style="background-image: url('https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=1800&q=80')">
+          <div class="hero__content">
+            <p class="hero__eyebrow">New Season</p>
+            <h1 class="hero__title">Summer<br/>Edit 2026</h1>
+            <p class="hero__subtitle">Curated pieces for the modern wardrobe</p>
+            <div class="hero__actions">
+              <a href="#new-arrivals" class="btn btn--primary">Shop Now</a>
+              <a href="#categories" class="btn btn--outline">Explore All</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__slide" style="background-image: url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1800&q=80')">
+          <div class="hero__content">
+            <p class="hero__eyebrow">Exclusive</p>
+            <h1 class="hero__title">Evening<br/>Elegance</h1>
+            <p class="hero__subtitle">Dressed for every occasion</p>
+            <div class="hero__actions">
+              <a href="#categories" class="btn btn--primary">Discover</a>
+              <a href="#new-arrivals" class="btn btn--outline">New Arrivals</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__slide" style="background-image: url('https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=1800&q=80')">
+          <div class="hero__content">
+            <p class="hero__eyebrow">Timeless</p>
+            <h1 class="hero__title">The<br/>Essentials</h1>
+            <p class="hero__subtitle">Quality basics you'll reach for every day</p>
+            <div class="hero__actions">
+              <a href="#categories" class="btn btn--primary">Shop Basics</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="hero__controls">
+        <button class="hero__arrow hero__arrow--prev" id="heroPrev" aria-label="Previous slide">&#8592;</button>
+        <div class="hero__dots" id="heroDots">
+          <span class="hero__dot active"></span>
+          <span class="hero__dot"></span>
+          <span class="hero__dot"></span>
+        </div>
+        <button class="hero__arrow hero__arrow--next" id="heroNext" aria-label="Next slide">&#8594;</button>
+      </div>
+    </section>
+
+    <!-- Category Grid -->
+    <section class="categories section" id="categories">
+      <div class="container">
+        <h2 class="section__title">Shop By Category</h2>
+        <div class="categories__grid">
+
+          <a href="#" class="category-card category-card--large">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80" alt="Women's Collection" loading="lazy" />
+            <div class="category-card__overlay">
+              <h3>Women</h3>
+              <span>Explore →</span>
+            </div>
+          </a>
+
+          <a href="#" class="category-card">
+            <img src="https://images.unsplash.com/photo-1490578474895-699cd4e2cf59?w=800&q=80" alt="Men's Collection" loading="lazy" />
+            <div class="category-card__overlay">
+              <h3>Men</h3>
+              <span>Explore →</span>
+            </div>
+          </a>
+
+          <a href="#" class="category-card">
+            <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=800&q=80" alt="Accessories" loading="lazy" />
+            <div class="category-card__overlay">
+              <h3>Accessories</h3>
+              <span>Explore →</span>
+            </div>
+          </a>
+
+          <a href="#" class="category-card">
+            <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=800&q=80" alt="Sale" loading="lazy" />
+            <div class="category-card__overlay category-card__overlay--sale">
+              <h3>Sale</h3>
+              <span>Up to 50% off →</span>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- New Arrivals -->
+    <section class="products section" id="new-arrivals">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">New Arrivals</h2>
+          <a href="#" class="section__link">View All →</a>
+        </div>
+        <div class="products__grid">
+
+          <div class="product-card" data-id="1" data-name="Linen Wrap Dress" data-price="89">
+            <div class="product-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=600&q=80" alt="Linen Wrap Dress" loading="lazy" />
+              <div class="product-card__badges">
+                <span class="badge badge--new">New</span>
+              </div>
+              <div class="product-card__actions">
+                <button class="product-action-btn add-to-cart" aria-label="Add to cart">Add to Cart</button>
+                <button class="product-action-btn wishlist-btn" aria-label="Wishlist">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__category">Women</p>
+              <h3 class="product-card__name">Linen Wrap Dress</h3>
+              <p class="product-card__price">$89.00</p>
+            </div>
+          </div>
+
+          <div class="product-card" data-id="2" data-name="Structured Blazer" data-price="145">
+            <div class="product-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1551803091-e20673f15770?w=600&q=80" alt="Structured Blazer" loading="lazy" />
+              <div class="product-card__badges">
+                <span class="badge badge--new">New</span>
+                <span class="badge badge--hot">Hot</span>
+              </div>
+              <div class="product-card__actions">
+                <button class="product-action-btn add-to-cart" aria-label="Add to cart">Add to Cart</button>
+                <button class="product-action-btn wishlist-btn" aria-label="Wishlist">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__category">Women</p>
+              <h3 class="product-card__name">Structured Blazer</h3>
+              <p class="product-card__price">$145.00</p>
+            </div>
+          </div>
+
+          <div class="product-card" data-id="3" data-name="Slim Chino Trousers" data-price="75">
+            <div class="product-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=600&q=80" alt="Slim Chino Trousers" loading="lazy" />
+              <div class="product-card__badges"></div>
+              <div class="product-card__actions">
+                <button class="product-action-btn add-to-cart" aria-label="Add to cart">Add to Cart</button>
+                <button class="product-action-btn wishlist-btn" aria-label="Wishlist">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__category">Men</p>
+              <h3 class="product-card__name">Slim Chino Trousers</h3>
+              <p class="product-card__price">$75.00</p>
+            </div>
+          </div>
+
+          <div class="product-card" data-id="4" data-name="Silk Midi Skirt" data-price="110">
+            <div class="product-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?w=600&q=80" alt="Silk Midi Skirt" loading="lazy" />
+              <div class="product-card__badges">
+                <span class="badge badge--sale">-20%</span>
+              </div>
+              <div class="product-card__actions">
+                <button class="product-action-btn add-to-cart" aria-label="Add to cart">Add to Cart</button>
+                <button class="product-action-btn wishlist-btn" aria-label="Wishlist">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__category">Women</p>
+              <h3 class="product-card__name">Silk Midi Skirt</h3>
+              <div class="product-card__price-group">
+                <p class="product-card__price">$88.00</p>
+                <p class="product-card__price product-card__price--old">$110.00</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Promo Banner -->
+    <section class="promo-banner">
+      <div class="promo-banner__content">
+        <p class="promo-banner__eyebrow">Limited Time</p>
+        <h2 class="promo-banner__title">End of Season Sale</h2>
+        <p class="promo-banner__text">Up to 50% off selected styles. Don't miss out.</p>
+        <a href="#" class="btn btn--primary">Shop the Sale</a>
+      </div>
+    </section>
+
+    <!-- Bestsellers -->
+    <section class="products section">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title">Bestsellers</h2>
+          <a href="#" class="section__link">View All →</a>
+        </div>
+        <div class="products__grid">
+
+          <div class="product-card" data-id="5" data-name="Classic White Shirt" data-price="65">
+            <div class="product-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=600&q=80" alt="Classic White Shirt" loading="lazy" />
+              <div class="product-card__badges"></div>
+              <div class="product-card__actions">
+                <button class="product-action-btn add-to-cart" aria-label="Add to cart">Add to Cart</button>
+                <button class="product-action-btn wishlist-btn" aria-label="Wishlist">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__category">Unisex</p>
+              <h3 class="product-card__name">Classic White Shirt</h3>
+              <p class="product-card__price">$65.00</p>
+            </div>
+          </div>
+
+          <div class="product-card" data-id="6" data-name="Relaxed Linen Pants" data-price="95">
+            <div class="product-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1594938298603-c8148c4b5ede?w=600&q=80" alt="Relaxed Linen Pants" loading="lazy" />
+              <div class="product-card__badges">
+                <span class="badge badge--hot">Hot</span>
+              </div>
+              <div class="product-card__actions">
+                <button class="product-action-btn add-to-cart" aria-label="Add to cart">Add to Cart</button>
+                <button class="product-action-btn wishlist-btn" aria-label="Wishlist">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__category">Men</p>
+              <h3 class="product-card__name">Relaxed Linen Pants</h3>
+              <p class="product-card__price">$95.00</p>
+            </div>
+          </div>
+
+          <div class="product-card" data-id="7" data-name="Floral Maxi Dress" data-price="120">
+            <div class="product-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=600&q=80" alt="Floral Maxi Dress" loading="lazy" />
+              <div class="product-card__badges">
+                <span class="badge badge--new">New</span>
+              </div>
+              <div class="product-card__actions">
+                <button class="product-action-btn add-to-cart" aria-label="Add to cart">Add to Cart</button>
+                <button class="product-action-btn wishlist-btn" aria-label="Wishlist">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__category">Women</p>
+              <h3 class="product-card__name">Floral Maxi Dress</h3>
+              <p class="product-card__price">$120.00</p>
+            </div>
+          </div>
+
+          <div class="product-card" data-id="8" data-name="Tailored Coat" data-price="220">
+            <div class="product-card__image-wrap">
+              <img src="https://images.unsplash.com/photo-1548624313-0396c75e4b1a?w=600&q=80" alt="Tailored Coat" loading="lazy" />
+              <div class="product-card__badges"></div>
+              <div class="product-card__actions">
+                <button class="product-action-btn add-to-cart" aria-label="Add to cart">Add to Cart</button>
+                <button class="product-action-btn wishlist-btn" aria-label="Wishlist">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__category">Women</p>
+              <h3 class="product-card__name">Tailored Coat</h3>
+              <p class="product-card__price">$220.00</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Features / USPs -->
+    <section class="features section">
+      <div class="container">
+        <div class="features__grid">
+          <div class="feature">
+            <div class="feature__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            </div>
+            <h3>Free Shipping</h3>
+            <p>On all orders over $75</p>
+          </div>
+          <div class="feature">
+            <div class="feature__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+            </div>
+            <h3>Easy Returns</h3>
+            <p>30-day hassle-free returns</p>
+          </div>
+          <div class="feature">
+            <div class="feature__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Secure Payment</h3>
+            <p>100% secure transactions</p>
+          </div>
+          <div class="feature">
+            <div class="feature__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <h3>24/7 Support</h3>
+            <p>Dedicated customer care</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Strip -->
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="about__inner">
+          <div class="about__image">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80" alt="About Hemm Collection" loading="lazy" />
+          </div>
+          <div class="about__content">
+            <p class="section__eyebrow">Our Story</p>
+            <h2 class="section__title">Crafted With Purpose</h2>
+            <p>Hemm Collection was born from a belief that fashion should feel effortless and intentional. We curate timeless pieces made from quality fabrics — designed to move with you through every chapter of life.</p>
+            <p>Every garment in our collection is thoughtfully selected to ensure comfort, style, and longevity. Fashion that doesn't just look good, but does good.</p>
+            <a href="#" class="btn btn--primary">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Instagram / Lookbook -->
+    <section class="lookbook section">
+      <div class="container">
+        <h2 class="section__title lookbook__title">Style Inspiration</h2>
+        <p class="lookbook__subtitle">Tag us <strong>@hemmcollection</strong> to be featured</p>
+        <div class="lookbook__grid">
+          <a href="#" class="lookbook__item"><img src="https://images.unsplash.com/photo-1581044777550-4cfa60707c03?w=400&q=80" alt="Look 1" loading="lazy" /></a>
+          <a href="#" class="lookbook__item"><img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=400&q=80" alt="Look 2" loading="lazy" /></a>
+          <a href="#" class="lookbook__item"><img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=400&q=80" alt="Look 3" loading="lazy" /></a>
+          <a href="#" class="lookbook__item"><img src="https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?w=400&q=80" alt="Look 4" loading="lazy" /></a>
+          <a href="#" class="lookbook__item"><img src="https://images.unsplash.com/photo-1550614000-4895a10e1bfd?w=400&q=80" alt="Look 5" loading="lazy" /></a>
+          <a href="#" class="lookbook__item"><img src="https://images.unsplash.com/photo-1506152983158-b4a74a01c721?w=400&q=80" alt="Look 6" loading="lazy" /></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+      <div class="container">
+        <div class="newsletter__inner">
+          <h2 class="newsletter__title">Stay in the Loop</h2>
+          <p class="newsletter__text">Subscribe for exclusive offers, early access to new drops, and style inspiration delivered to your inbox.</p>
+          <form class="newsletter__form" id="newsletterForm" novalidate>
+            <input type="email" placeholder="Your email address" class="newsletter__input" id="newsletterEmail" required />
+            <button type="submit" class="btn btn--primary">Subscribe</button>
+          </form>
+          <p class="newsletter__fine">No spam, ever. Unsubscribe any time.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Cart Drawer -->
+  <div class="cart-drawer" id="cartDrawer">
+    <div class="cart-drawer__header">
+      <h3>Your Cart</h3>
+      <button class="cart-drawer__close" id="cartClose" aria-label="Close cart">&times;</button>
+    </div>
+    <div class="cart-drawer__body" id="cartBody">
+      <div class="cart-empty" id="cartEmpty">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <p>Your cart is empty</p>
+        <a href="#categories" class="btn btn--primary" onclick="closeCart()">Start Shopping</a>
+      </div>
+      <ul class="cart-items" id="cartItems"></ul>
+    </div>
+    <div class="cart-drawer__footer" id="cartFooter" style="display:none">
+      <div class="cart-total">
+        <span>Total</span>
+        <span id="cartTotal">$0.00</span>
+      </div>
+      <button class="btn btn--primary btn--full">Proceed to Checkout</button>
+      <button class="btn btn--outline btn--full" id="clearCartBtn">Clear Cart</button>
+    </div>
+  </div>
+  <div class="cart-overlay" id="cartOverlay"></div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast"></div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+
+        <div class="footer__brand">
+          <div class="footer__logo">HEMM<span>COLLECTION</span></div>
+          <p>Timeless style, effortlessly curated.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" aria-label="Facebook">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" aria-label="TikTok">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+            </a>
+            <a href="#" aria-label="Pinterest">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.236 2.636 7.855 6.356 9.312-.088-.791-.167-2.005.035-2.868.181-.78 1.172-4.97 1.172-4.97s-.299-.598-.299-1.482c0-1.388.806-2.428 1.808-2.428.852 0 1.265.64 1.265 1.408 0 .858-.546 2.14-.828 3.33-.236.995.499 1.806 1.476 1.806 1.772 0 3.137-1.868 3.137-4.568 0-2.39-1.717-4.061-4.168-4.061-2.84 0-4.507 2.13-4.507 4.332 0 .857.33 1.776.742 2.278a.3.3 0 0 1 .069.284c-.076.312-.244.995-.277 1.134-.044.183-.145.222-.334.134-1.249-.581-2.03-2.407-2.03-3.874 0-3.154 2.292-6.052 6.608-6.052 3.469 0 6.165 2.473 6.165 5.776 0 3.447-2.173 6.22-5.19 6.22-1.013 0-1.966-.527-2.292-1.148l-.623 2.378c-.226.869-.835 1.958-1.244 2.621.937.29 1.931.446 2.962.446 5.523 0 10-4.477 10-10S17.523 2 12 2z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="#">New Arrivals</a></li>
+            <li><a href="#">Women</a></li>
+            <li><a href="#">Men</a></li>
+            <li><a href="#">Accessories</a></li>
+            <li><a href="#">Sale</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Help</h4>
+          <ul>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Shipping & Returns</a></li>
+            <li><a href="#">Size Guide</a></li>
+            <li><a href="#">Track My Order</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Sustainability</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; 2026 Hemm Collection. All rights reserved.</p>
+        <div class="footer__payments">
+          <span>Visa</span>
+          <span>Mastercard</span>
+          <span>PayPal</span>
+          <span>Apple Pay</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
